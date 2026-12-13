@@ -59,5 +59,7 @@ A standalone, battery-powered embedded wearable system built on the **Seeed Stud
 
 ```text
 wearable-motion-data-logger/
-├── code.py       # CircuitPython embedded firmware | الكود الرئيسي للمتحكم
-└── README.md     # Bilingual documentation | ملف التوثيق باللغتين
+├── docs/
+│   └── Activity_Analysis.xlsx    # Activity motion data analysis & charts | تحليل البيانات الحركية والرسوم البيانية
+├── code.py                       # CircuitPython embedded firmware | الكود الرئيسي للمتحكم
+└── README.md                     # Bilingual documentation | ملف التوثيق باللغتين
